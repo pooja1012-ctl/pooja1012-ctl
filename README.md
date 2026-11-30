@@ -1,3 +1,6 @@
+<div align="center">
+  <img src="github-banner.png" width="100%" />
+</div>
 # Hi there, I'm Swapnali Pawar 👋
 
 ### Java Backend Developer | Spring Boot | REST APIs | SQL
