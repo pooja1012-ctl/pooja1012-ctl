@@ -1,6 +1,12 @@
 <div align="center">
   <img src="github-banner.png" width="100%" />
 </div>
+
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=BD8AFF&center=true&vCenter=true&width=700&lines=Java+Backend+Developer;Spring+Boot+%7C+REST+API+Developer;Building+Projects+%26+Learning+Every+Day" alt="Typing SVG" />
+  </a>
+</p>
 # Hi there, I'm Swapnali Pawar 👋
 
 ### Java Backend Developer | Spring Boot | REST APIs | SQL
@@ -70,13 +76,39 @@ Tech Stack: Java, Spring Boot
 
 ---
 
-## 🤝 Connect With Me
+## 📈 Coding Activity
 
-📧 Email: pswapnali958@gmail.com
-
-💼 LinkedIn: https://www.linkedin.com/in/swapnali-pawar-7a3a77376/
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=pooja1012-ctl&theme=tokyo-night&hide_border=true)
 
 ---
 
+## 💡 Developer Mindset
+
+- 💻 Write clean and maintainable code
+- 🧠 Learn by building real-world projects
+- 🔍 Debug, improve, and optimize
+- 🤝 Collaborate and grow with other developers
+
+---
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/swapnali-pawar-7a3a77376/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="mailto:pswapnali958@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  💼 Open to entry-level Java Developer opportunities
+</p>
+
+
 ⭐ *Always learning, always building, always improving.*
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=pooja1012-ctl&label=Profile+Views&color=8A2BE2&style=flat" alt="Profile views" />
+</p>
